@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fundo escuro padrão para combinar com NMIXX/K-pop */
+body {
+  @apply bg-gray-900 text-white min-h-screen overflow-x-hidden;
+}
